@@ -1,0 +1,419 @@
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #172b3a;
+  background: #f5f7f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.topbar {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #e1e8eb;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #173b37;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #176b59;
+  color: white;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+}
+
+.project-tag,
+.section-year {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #e5f2ed;
+  color: #176b59;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero {
+  margin: 30px 0 38px;
+  padding: 44px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #123f38, #176b59);
+  color: white;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #358c75;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.hero .eyebrow {
+  color: #a9e3cf;
+}
+
+.hero h1,
+.section-title h2 {
+  font-family: "Manrope", sans-serif;
+}
+
+.hero h1 {
+  max-width: 700px;
+  margin: 0;
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.2;
+}
+
+.hero > p:not(.eyebrow) {
+  max-width: 640px;
+  color: #d7e9e4;
+  line-height: 1.7;
+}
+
+.year-control {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.year-control select {
+  min-width: 120px;
+  background: white;
+  color: #173b37;
+}
+
+select {
+  padding: 11px 13px;
+  border: 1px solid #d4dfe2;
+  border-radius: 9px;
+  background: white;
+  color: #172b3a;
+}
+
+.content-section {
+  margin: 38px 0 46px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.section-title h2 {
+  margin: 0 0 7px;
+  font-size: 24px;
+}
+
+.section-title .eyebrow {
+  margin-bottom: 6px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.summary-card,
+.panel {
+  min-width: 0;
+  border: 1px solid #e0e8e9;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(27, 59, 57, 0.035);
+}
+
+.summary-card {
+  padding: 23px;
+  border-top: 3px solid #2a8b70;
+}
+
+.card-label,
+.card-note,
+.muted {
+  color: #6c7c84;
+}
+
+.card-label {
+  margin: 0;
+  font-size: 13px;
+}
+
+.summary-card h3 {
+  margin: 16px 0 12px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(20px, 2.2vw, 29px);
+  overflow-wrap: anywhere;
+}
+
+.card-note {
+  margin: 0;
+  font-size: 12px;
+}
+
+.explorer-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.8fr) minmax(0, 1.6fr);
+  gap: 20px;
+}
+
+.panel {
+  padding: 24px;
+}
+
+.panel h3 {
+  margin-top: 0;
+}
+
+.state-picker label,
+.compare-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #40555e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.state-picker select,
+.compare-form select {
+  width: 100%;
+}
+
+.state-profile {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid #e5ebed;
+}
+
+.profile-code {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 7px;
+  background: #e6f4ee;
+  color: #176b59;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.state-profile h3 {
+  margin: 14px 0;
+  font-size: 23px;
+}
+
+.state-profile .muted {
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.state-profile strong {
+  font-size: 18px;
+}
+
+.muted {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 13px;
+}
+
+th,
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e7edef;
+  white-space: nowrap;
+}
+
+th {
+  background: #f5f8f8;
+  color: #51646b;
+  font-weight: 700;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.compare-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #e0e8e9;
+  border-radius: 15px;
+  background: white;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #176b59;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #105346;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.comparison-panel {
+  margin-top: 20px;
+}
+
+.notice {
+  padding: 14px 16px;
+  border-radius: 9px;
+  background: #edf5f2;
+  color: #176b59;
+  font-size: 14px;
+}
+
+.notice.error {
+  background: #fff0ef;
+  color: #a12d29;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 26px 0 32px;
+  border-top: 1px solid #e0e8e9;
+  color: #718087;
+  font-size: 12px;
+}
+
+.footer strong {
+  color: #264b43;
+  font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .explorer-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .compare-form button {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .app-shell {
+    padding: 0 16px;
+  }
+
+  .topbar {
+    min-height: 68px;
+  }
+
+  .brand {
+    font-size: 13px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .project-tag {
+    display: none;
+  }
+
+  .hero {
+    margin-top: 20px;
+    padding: 28px 22px;
+    border-radius: 16px;
+  }
+
+  .summary-grid,
+  .compare-form {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-form button {
+    grid-column: auto;
+  }
+
+  .summary-card,
+  .panel {
+    padding: 19px;
+  }
+
+  .section-title h2 {
+    font-size: 21px;
+  }
+}

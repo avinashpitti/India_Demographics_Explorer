@@ -1,0 +1,30 @@
+
+# Python virtual environments
+.venv/
+.venv-test/
+venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
